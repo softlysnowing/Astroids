@@ -3,12 +3,19 @@ A small 2D game with 12 levels, 14 upgrades, asteroids, and a little ship. Yes i
 
 CONTROLS:
 Arrow keys - Movement (left and right to rotate, up to accelerate; down doesn't do anything by default)
+
 Space - Shoot (this can and should be held)
+
 Z - Rockets (later upgrade)
+
 X - Lightning (later upgrade)
+
 P - Pause
 
 CHEATS (do not read):
+
 Ctrl+H x 3 - Heal fully
+
 SHIFT + "BEEP" - Enter god mode
+
 G - Exit god mode
