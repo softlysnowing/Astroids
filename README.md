@@ -22,7 +22,7 @@ P - Pause
 
 ======================================
 
-CHEATS (do not read):
+CHEATS (do not use for full experience):
 
 Ctrl+H x 3 - Heal fully
 
