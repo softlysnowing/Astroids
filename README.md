@@ -12,6 +12,8 @@ X - Lightning (later upgrade)
 
 P - Pause
 
+
+
 CHEATS (do not read):
 
 Ctrl+H x 3 - Heal fully
