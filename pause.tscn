@@ -1,0 +1,131 @@
+[gd_scene load_steps=20 format=3 uid="uid://bl5gmndvko4p0"]
+
+[ext_resource type="Script" path="res://pause.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://brf2rcwonxtf1" path="res://Cooltext.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dcp64pq3gml63" path="res://Game Paused.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dh124gcp2mdty" path="res://Foozle_2DS0011_Void_MainShip/Main Ship/Main Ship - Weapons/PNGs/Main Ship - Weapons - Zapper.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://daup01nfbmc86" path="res://Foozle_2DS0011_Void_MainShip/Main Ship/Main Ship - Weapons/PNGs/Main Ship - Weapons - Rockets.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://ct85jcihfx74a" path="res://Foozle_2DS0011_Void_MainShip/Main Ship/Main Ship - Engine Effects/PNGs/Main Ship - Engines - Base Engine - Idle.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://ca7xwgwt1k0e6" path="res://Foozle_2DS0011_Void_MainShip/Main Ship/Main Ship - Weapons/PNGs/Main Ship - Weapons - Big Space Gun.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bsvdjaktcor3e" path="res://Foozle_2DS0011_Void_MainShip/Main Ship/Main Ship - Weapons/PNGs/Main Ship - Weapons - Auto Cannon.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bcgml5qjw0vk8" path="res://Foozle_2DS0011_Void_MainShip/Main Ship/Main Ship - Engines/PNGs/Main Ship - Engines - Base Engine.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://b1wu75ftqyvsl" path="res://Foozle_2DS0011_Void_MainShip/Main Ship/Main Ship - Bases/PNGs/Main Ship - Base - Full health.png" id="10"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnp2n"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cwd8t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnp2n")
+}],
+"loop": false,
+"name": &"Fire",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2k64"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_am2gs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2k64")
+}],
+"loop": false,
+"name": &"Fire",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ylytb"]
+atlas = ExtResource("6")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6m1pn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ylytb")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ehogq"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6oxyj"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2tfrm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ehogq")
+}],
+"loop": true,
+"name": &"Big",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6oxyj")
+}],
+"loop": true,
+"name": &"Normal",
+"speed": 12.0
+}]
+
+[node name="Pause" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Title" type="Sprite2D" parent="."]
+position = Vector2(852, 132)
+scale = Vector2(2.165, 2.165)
+texture = ExtResource("2")
+
+[node name="GamePaused" type="Sprite2D" parent="."]
+position = Vector2(852, 264)
+scale = Vector2(0.70339, 0.70339)
+texture = ExtResource("3")
+
+[node name="Player Sprite" type="Node2D" parent="."]
+position = Vector2(200, 175)
+scale = Vector2(5, 5)
+
+[node name="Lightning" type="AnimatedSprite2D" parent="Player Sprite"]
+sprite_frames = SubResource("SpriteFrames_cwd8t")
+animation = &"Fire"
+
+[node name="Rocket" type="AnimatedSprite2D" parent="Player Sprite"]
+sprite_frames = SubResource("SpriteFrames_am2gs")
+animation = &"Fire"
+
+[node name="EngineFlames" type="AnimatedSprite2D" parent="Player Sprite"]
+sprite_frames = SubResource("SpriteFrames_6m1pn")
+animation = &"Idle"
+
+[node name="Weapon" type="AnimatedSprite2D" parent="Player Sprite"]
+sprite_frames = SubResource("SpriteFrames_2tfrm")
+animation = &"Big"
+
+[node name="Engine" type="Sprite2D" parent="Player Sprite"]
+texture = ExtResource("9")
+
+[node name="Ship" type="Sprite2D" parent="Player Sprite"]
+texture = ExtResource("10")
+
+[node name="UI" type="RichTextLabel" parent="."]
+offset_left = 24.0
+offset_top = 320.0
+offset_right = 832.0
+offset_bottom = 904.0
+theme_override_font_sizes/normal_font_size = 35
+text = "Health:100"

@@ -1,0 +1,233 @@
+[gd_scene load_steps=24 format=3 uid="uid://b7vpp3hslarc4"]
+
+[ext_resource type="Script" path="res://sign.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dtffwx42k6xj3" path="res://Cooltext 2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://maq3oidl4qeh" path="res://Cooltext 3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ccjtwrnxshou4" path="res://Cooltext 4.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cj7bpstg02l3w" path="res://Checkpoint.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://d3w6664py7o65" path="res://You died!.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://brf2rcwonxtf1" path="res://Cooltext.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://b8oi6w1bx0vn3" path="res://Sprites png/ADurable Hull.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://11r4j3kh66hg" path="res://Sprites png/BTitanium Armor.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://drqkojtgw7n3o" path="res://Sprites png/CRapid Fire.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cavvmpsdktuk0" path="res://Sprites png/DMinigun.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://dogw1umulu0h6" path="res://Sprites png/ELarger Barrels.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dm8xpljx4cesk" path="res://Sprites png/FPlasma Blaster.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://dsgxqjtsw52ph" path="res://Sprites png/GMuzzle Velocity.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://bi6lqxwgca8jn" path="res://Sprites png/HSniper Shells.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://baf1au4pxkmau" path="res://Sprites png/IReverse Thrusters.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://be75tle3wme3r" path="res://Sprites png/JSupercharged Engine.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://ipwlr1mu2e3p" path="res://Sprites png/KRocket Launcher.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://ch3wjaf8f3eg8" path="res://Sprites png/LMissile Volley.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://cp1tu47453hrb" path="res://Sprites png/MElectric Blast.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://dp3ul4xhxqjrk" path="res://Sprites png/NTesla Bomb.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://cwsiku66jl6ag" path="res://Transparent.png" id="22"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3pwno"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8")
+}],
+"loop": true,
+"name": &"ADurable Hull",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9")
+}],
+"loop": true,
+"name": &"BTitanium Armor",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10")
+}],
+"loop": true,
+"name": &"CRapid Fire",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11")
+}],
+"loop": true,
+"name": &"DMinigun",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12")
+}],
+"loop": true,
+"name": &"ELarger Barrels",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13")
+}],
+"loop": true,
+"name": &"FPlasma Blaster",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14")
+}],
+"loop": true,
+"name": &"GMuzzle Velocity",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15")
+}],
+"loop": true,
+"name": &"HSniper Shells",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16")
+}],
+"loop": true,
+"name": &"IReverse Thrusters",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17")
+}],
+"loop": true,
+"name": &"JSupercharged Engine",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18")
+}],
+"loop": true,
+"name": &"KRocket Launcher",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19")
+}],
+"loop": true,
+"name": &"LMissile Volley",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20")
+}],
+"loop": true,
+"name": &"MElectric Blast",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21")
+}],
+"loop": true,
+"name": &"NTesla Bomb",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22")
+}],
+"loop": true,
+"name": &"O",
+"speed": 5.0
+}]
+
+[node name="Sign" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Panel" type="Panel" parent="."]
+offset_right = 960.0
+offset_bottom = 576.0
+
+[node name="Choose" type="Sprite2D" parent="."]
+position = Vector2(480, 228)
+scale = Vector2(0.705, 0.705)
+texture = ExtResource("2")
+
+[node name="Press Space" type="Sprite2D" parent="."]
+position = Vector2(480, 300)
+scale = Vector2(0.867, 0.867)
+texture = ExtResource("3")
+
+[node name="Progress" type="Sprite2D" parent="."]
+position = Vector2(480, 300)
+scale = Vector2(0.401, 0.401)
+texture = ExtResource("4")
+
+[node name="Checkpoint" type="Sprite2D" parent="."]
+position = Vector2(480, 240)
+scale = Vector2(0.501, 0.501)
+texture = ExtResource("5")
+
+[node name="You Died" type="Sprite2D" parent="."]
+position = Vector2(480, 228)
+scale = Vector2(1.125, 1.125)
+texture = ExtResource("6")
+
+[node name="Title" type="Sprite2D" parent="."]
+position = Vector2(480, 120)
+scale = Vector2(2.17, 2.17)
+texture = ExtResource("7")
+
+[node name="Upg1" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 56.0
+offset_top = 256.0
+offset_right = 448.0
+offset_bottom = 552.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(196, 148)
+
+[node name="UpgIcon1" type="AnimatedSprite2D" parent="Upg1"]
+position = Vector2(196, 147)
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_3pwno")
+animation = &"LMissile Volley"
+
+[node name="Upg2" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 512.0
+offset_top = 256.0
+offset_right = 904.0
+offset_bottom = 552.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(196, 148)
+
+[node name="UpgIcon2" type="AnimatedSprite2D" parent="Upg2"]
+position = Vector2(196, 147)
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_3pwno")
+animation = &"DMinigun"
+
+[connection signal="button_down" from="Upg1" to="." method="_upg1_button_down" flags=18]
+[connection signal="button_up" from="Upg1" to="." method="_upg1_button_up" flags=18]
+[connection signal="mouse_entered" from="Upg1" to="." method="_upg1_mouse_entered" flags=18]
+[connection signal="mouse_exited" from="Upg1" to="." method="_upg1_mouse_exited" flags=18]
+[connection signal="button_down" from="Upg2" to="." method="_upg2_button_down" flags=18]
+[connection signal="button_up" from="Upg2" to="." method="_upg2_button_up" flags=18]
+[connection signal="mouse_entered" from="Upg2" to="." method="_upg2_mouse_entered" flags=18]
+[connection signal="mouse_exited" from="Upg2" to="." method="_upg2_mouse_exited" flags=18]
